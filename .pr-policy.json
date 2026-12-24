@@ -1,0 +1,6 @@
+{
+  "failOn": "error",
+  "ignorePaths": [
+    "test"
+  ]
+}
