@@ -1,5 +1,5 @@
 name: "AI-PR & Shift-Left Policy Gate"
-description: "Deterministic 10-rule policy gate for AI-generated PRs and shift-left CI security. Zero dependencies, zero API keys, zero egress."
+description: "Deterministic 10-rule shift-left policy gate for AI-generated PRs: zero deps, zero API keys, zero egress, SARIF."
 author: "DataDock Labs"
 
 branding:
