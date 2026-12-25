@@ -2,6 +2,19 @@
 
 All notable changes to `@datadock-labs/ai-pr-policy-gate` are documented here.
 
+## [1.0.2] - 2026-12-25
+
+### Changed
+- Upgraded GitHub Actions runtime from deprecated `node20` to `node24` in `action.yml` (Node 20 was removed on GitHub-hosted runners in September 2026) and updated `package.json` version to `1.0.2`.
+
+## [1.0.1] - 2026-12-24
+
+### Changed
+- Shortened `action.yml` `description` to 112 characters (`<= 125` GitHub Marketplace limit).
+
+### Published
+- Published live on **GitHub Marketplace**: `https://github.com/marketplace/actions/ai-pr-shift-left-policy-gate` (commit `77e8fd0`, `v1.0.1` + `v1` major tag, Primary: `Security`, Secondary: `Code quality`, `$0` MIT Action).
+
 ## [1.0.0] - 2026-12-24
 
 ### Added

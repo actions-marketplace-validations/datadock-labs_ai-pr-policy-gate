@@ -22,7 +22,7 @@ describe('Package & Repository Hygiene', () => {
   it('package.json has zero dependencies, ESM type, MIT license, bin, exports, and Node >= 18', () => {
     const pkg = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8'));
     assert.equal(pkg.name, '@datadock-labs/ai-pr-policy-gate');
-    assert.equal(pkg.version, '1.0.0');
+    assert.equal(pkg.version, '1.0.2');
     assert.equal(pkg.type, 'module');
     assert.equal(pkg.license, 'MIT');
     assert.equal(pkg.bin['pr-policy-gate'], './bin/pr-policy-gate.mjs');
@@ -32,9 +32,9 @@ describe('Package & Repository Hygiene', () => {
     assert.deepEqual(pkg.devDependencies, {});
   });
 
-  it('action.yml defines Node20 entrypoint, branding, and all required inputs/outputs', () => {
+  it('action.yml defines Node24 entrypoint, branding, and all required inputs/outputs', () => {
     const yml = fs.readFileSync(path.join(REPO_ROOT, 'action.yml'), 'utf8');
-    assert.ok(yml.includes('using: "node20"') || yml.includes("using: 'node20'"));
+    assert.ok(yml.includes('using: "node24"') || yml.includes("using: 'node24'"));
     assert.ok(yml.includes('main: "bin/action-entry.mjs"') || yml.includes("main: 'bin/action-entry.mjs'"));
     assert.ok(yml.includes('icon: shield'));
     assert.ok(yml.includes('color: blue'));

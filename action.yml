@@ -65,5 +65,5 @@ outputs:
     description: "Path to the generated SARIF 2.1.0 report file, if written."
 
 runs:
-  using: "node20"
+  using: "node24"
   main: "bin/action-entry.mjs"

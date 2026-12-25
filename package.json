@@ -1,6 +1,6 @@
 {
   "name": "@datadock-labs/ai-pr-policy-gate",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Deterministic AI-PR and shift-left policy compliance gate for GitHub Actions and CLI. Zero dependencies, zero API keys, zero egress.",
   "type": "module",
   "license": "MIT",
