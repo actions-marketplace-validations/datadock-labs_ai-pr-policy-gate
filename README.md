@@ -169,3 +169,8 @@ debugger;
 ## License
 
 MIT — [DataDock Labs](./LICENSE)
+
+## Companion IDE Tools (DataDock Labs)
+
+- **VS Code & `stdio` MCP (Free, Offline):** [AI-Agent Safety Rail & Policy Workbench on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=datadock-labs.ai-agent-safety-rail)
+- **JetBrains IDEs (Free, Offline):** [Cert & Config Inspector](https://plugins.jetbrains.com/plugin/37715-cert--config-inspector) · [SQL & Migration Safety Guard](https://plugins.jetbrains.com/plugin/37716-sql--migration-safety-guard) · [EU CRA SBOM & License Auditor](https://plugins.jetbrains.com/plugin/37727-eu-cra-sbom--license-auditor) · [API Contract & OWASP Guard](https://plugins.jetbrains.com/plugin/37728-api-contract--owasp-guard) ([All JetBrains plugins](https://plugins.jetbrains.com/vendor/datadock-labs))
